@@ -133,6 +133,7 @@ Install dependencies:
 ```bash
 pip install pyautogui pandas rapidfuzz keyboard openpyxl
 ```
+Give your inputs and before pressing enter for the last input (time), Open the Results Website in full screen, keep the cmd/ide window in such a way that the input buttons are visible and then press enter.
 
 **System Requirements**
 
